@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# SQLite Database files (generated automatically on startup)
+todo.db
+todo.db-journal
+todo.db-wal
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-specific local extractions/builds
+extracted-dev/
